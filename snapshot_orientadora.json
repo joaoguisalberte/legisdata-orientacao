@@ -1,0 +1,30 @@
+{
+  "gerado_em": "30/12/2026 20:45",
+  "sessoes": [],
+  "falas": [],
+  "codificacoes": [],
+  "triangulacoes": [],
+  "resumo_chk": {
+    "sessoes_total": 0,
+    "falas_total": 0,
+    "falas_prontas_redacao": 0,
+    "falas_trianguladas": 0,
+    "falas_por_status": {
+      "1_Inbox": 0,
+      "2_Triagem": 0,
+      "3_Transcricao": 0,
+      "4_Codificacao": 0,
+      "5_Revisao": 0,
+      "6_Analise": 0,
+      "7_Redacao": 0
+    },
+    "codificacoes_total": 0,
+    "codigos_distintos": 0,
+    "casos_b_ou_c": 0,
+    "temas_observados": 0,
+    "pendencias": []
+  },
+  "linhas_matriz": [],
+  "res_partido": {},
+  "res_orador": {}
+}
